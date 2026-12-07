@@ -10,7 +10,7 @@ Explore the Dahboards below. Each has its own dedicated README with more details
 
 ## 📉 Data Jobs Dashboard (V1 - Comprehensive Exploration)
 
-![Data Jobs DB GIF](/images/Project1_Image1.png)
+![Data Jobs DB GIF](/Images/Project1_Image1.png)
 
 
 **Key Power BI Skills Utilized:**
