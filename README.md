@@ -25,4 +25,4 @@ Explore the Dahboards below. Each has its own dedicated README with more details
 * ⚪ Buttons & Bookmarks for Page Navigation
 * ➡️ Drill-Through Functionality
 
-[➡️ **View Full Project 1 Details(README)](/Data_Jobs_v1/README.md)
+[➡️ **View Full Project 1 Details(README)**](/Data_Jobs_v1/README.md)
