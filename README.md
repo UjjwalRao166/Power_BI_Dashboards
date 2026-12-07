@@ -30,7 +30,7 @@ Explore the Dahboards below. Each has its own dedicated README with more details
 
 
 # 📊 Data Jobs Dashboard 2.0 (V2 - Single Page Focus)
-![Data Jobs Dashboard v2.0](/images/Project2_image1.png)
+![Data Jobs Dashboard v2.0](/Images/Project2_image1.png)
 
 **Key Power BI Skills Utilized (demonstrating progression):**
 * 🎨 Advanced Dashboard Design (Single-Page UX & Optimization)
